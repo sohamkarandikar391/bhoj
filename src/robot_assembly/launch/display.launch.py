@@ -36,7 +36,7 @@ def generate_launch_description():
             package='tf2_ros',
             executable='static_transform_publisher',
             name='world_to_base',
-            arguments=['-0.54', '1.31', '-0.90', '0', '0', '0', 'world', 'base_link'],
+            arguments=['-0.594', '1.367', '-0.854', '0', '0', '0', 'world', 'base_link'],
             output='screen'
         ),
     ])
